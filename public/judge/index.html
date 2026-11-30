@@ -510,21 +510,21 @@ footer .stampline{width:100%;font:500 12px/1.5 var(--font-data)}
     <h2 id="video-h">2:46. Kiro at 1:05 and 1:22.</h2>
     <div class="vgrid">
       <div class="player" id="yt">
-        <a class="play" href="https://youtu.be/Jv69K3jQ6QI" data-t="0">
+        <a class="play" href="https://youtu.be/ve3QatcKAxw" data-t="0">
           <img src="/landing/og.jpg?v=p4" width="1200" height="630" alt="" loading="lazy" decoding="async">
           <span><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M6 4.5v11l9-5.5z"/></svg>Play the demo video (2:46, YouTube)</span>
         </a>
       </div>
       <div>
         <ol class="chapters" aria-label="Video chapters">
-          <li><a href="https://youtu.be/Jv69K3jQ6QI?t=0" data-t="0"><time datetime="PT0M0S">0:00</time><span>It lives (cold open)</span></a></li>
-          <li><a href="https://youtu.be/Jv69K3jQ6QI?t=21" data-t="21"><time datetime="PT0M21S">0:21</time><span>Check a page against its own checksum (live)</span></a></li>
-          <li><a href="https://youtu.be/Jv69K3jQ6QI?t=43" data-t="43"><time datetime="PT0M43S">0:43</time><span>Who is allowed to fix it: the gate</span></a></li>
-          <li class="kiro"><a href="https://youtu.be/Jv69K3jQ6QI?t=65" data-t="65"><time datetime="PT1M5S">1:05</time><span>Kiro specs, and what Kiro caught</span></a></li>
-          <li class="kiro"><a href="https://youtu.be/Jv69K3jQ6QI?t=82" data-t="82"><time datetime="PT1M22S">1:22</time><span>The agent, its tools and its hooks</span></a></li>
-          <li><a href="https://youtu.be/Jv69K3jQ6QI?t=110" data-t="110"><time datetime="PT1M50S">1:50</time><span>The patch, and a cheat refused</span></a></li>
-          <li><a href="https://youtu.be/Jv69K3jQ6QI?t=132" data-t="132"><time datetime="PT2M12S">2:12</time><span>The death certificate, reversed</span></a></li>
-          <li><a href="https://youtu.be/Jv69K3jQ6QI?t=143" data-t="143"><time datetime="PT2M23S">2:23</time><span>Receipts, honest limits, try it</span></a></li>
+          <li><a href="https://youtu.be/ve3QatcKAxw?t=0" data-t="0"><time datetime="PT0M0S">0:00</time><span>It lives (cold open)</span></a></li>
+          <li><a href="https://youtu.be/ve3QatcKAxw?t=21" data-t="21"><time datetime="PT0M21S">0:21</time><span>Check a page against its own checksum (live)</span></a></li>
+          <li><a href="https://youtu.be/ve3QatcKAxw?t=43" data-t="43"><time datetime="PT0M43S">0:43</time><span>Who is allowed to fix it: the gate</span></a></li>
+          <li class="kiro"><a href="https://youtu.be/ve3QatcKAxw?t=65" data-t="65"><time datetime="PT1M5S">1:05</time><span>Kiro specs, and what Kiro caught</span></a></li>
+          <li class="kiro"><a href="https://youtu.be/ve3QatcKAxw?t=82" data-t="82"><time datetime="PT1M22S">1:22</time><span>The agent, its tools and its hooks</span></a></li>
+          <li><a href="https://youtu.be/ve3QatcKAxw?t=110" data-t="110"><time datetime="PT1M50S">1:50</time><span>The patch, and a cheat refused</span></a></li>
+          <li><a href="https://youtu.be/ve3QatcKAxw?t=132" data-t="132"><time datetime="PT2M12S">2:12</time><span>The death certificate, reversed</span></a></li>
+          <li><a href="https://youtu.be/ve3QatcKAxw?t=143" data-t="143"><time datetime="PT2M23S">2:23</time><span>Receipts, honest limits, try it</span></a></li>
         </ol>
         <p class="note" style="margin-top:14px">Cut on 2026-11-25 at evals release 1, so its receipts shot reads 492 tests and 6 of 6 model runs; the figures on this page are from the later code (<a href="#limits">limit 6</a>). The voice-over is synthesized.</p>
       </div>
@@ -624,7 +624,7 @@ footer .stampline{width:100%;font:500 12px/1.5 var(--font-data)}
       <a href="/kiro">/kiro</a>
       <a href="/landing/">Landing</a>
       <a href="/deck/">Pitch deck</a>
-      <a href="https://youtu.be/Jv69K3jQ6QI">Video</a>
+      <a href="https://youtu.be/ve3QatcKAxw">Video</a>
       <a href="https://github.com/edycutjong/ready">GitHub (MIT)</a>
       <a href="https://github.com/edycutjong/ready/blob/main/JUDGE.md">JUDGE.md</a>
       <a href="https://dev.to/edycutjong/i-gave-a-kiro-agent-a-commodore-64-and-a-checksum-it-cant-argue-with-5hbn">Write-up</a>
@@ -640,7 +640,7 @@ footer .stampline{width:100%;font:500 12px/1.5 var(--font-data)}
 (() => {
   const box = document.getElementById("yt");
   const play = (t) => {
-    box.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/Jv69K3jQ6QI?autoplay=1&rel=0&start=' + (t | 0) +
+    box.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/ve3QatcKAxw?autoplay=1&rel=0&start=' + (t | 0) +
       '" title="SYNTAX ERROR IN 20, demo video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';
   };
   document.querySelectorAll("[data-t]").forEach((a) => a.addEventListener("click", (e) => {

@@ -9,7 +9,7 @@
 
   [![For judges](https://img.shields.io/badge/For_judges-the_judge_path-1F4E79?style=for-the-badge)](https://ready.edycu.dev/judge)
   [![Live Demo](https://img.shields.io/badge/🚀_Live-Demo-06b6d4?style=for-the-badge)](https://ready.edycu.dev)
-  [![Demo Video](https://img.shields.io/badge/▶_Demo-Video-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/Jv69K3jQ6QI)
+  [![Demo Video](https://img.shields.io/badge/▶_Demo-Video-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/ve3QatcKAxw)
   [![Landing](docs/badges/production-landing.svg)](https://ready.edycu.dev/landing/)
   [![Scan](docs/badges/production-scan.svg)](https://ready.edycu.dev/scan)
   [![Kiro view](docs/badges/production-kiro.svg)](https://ready.edycu.dev/kiro)

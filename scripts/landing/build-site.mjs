@@ -172,7 +172,7 @@ const hooksN = profile.hooks.length + readdirSync(ROOT + ".kiro/hooks").filter((
 ok(specsN === 4 && hooksN === 4 && profile.model === start.model, "4 specs, 4 hooks, the profile's model is the recorded run's");
 const spP = jsonOf("evidence/spikes/spike-P-ocr-live.json").results.find((r) => r.width === 1600); ok(spP, "spike P 1600 px row");
 const JUDGE_MD = rd("JUDGE.md");
-const CHAPTERS = [...JUDGE_MD.matchAll(/\[(\d):(\d\d) ([^\]]+)\]\(https:\/\/youtu\.be\/Jv69K3jQ6QI\?t=(\d+)\)/g)].map((m) => ({ t: +m[4], at: `${m[1]}:${m[2]}`, label: m[3] }));
+const CHAPTERS = [...JUDGE_MD.matchAll(/\[(\d):(\d\d) ([^\]]+)\]\(https:\/\/youtu\.be\/ve3QatcKAxw\?t=(\d+)\)/g)].map((m) => ({ t: +m[4], at: `${m[1]}:${m[2]}`, label: m[3] }));
 ok(CHAPTERS.length === 8 && CHAPTERS.every((c) => c.t === +c.at.split(":")[0] * 60 + +c.at.slice(-2)), "JUDGE.md lists 8 video chapters whose ?t= matches the label");
 ok(CHAPTERS.some((c) => c.at === "1:05") && CHAPTERS.some((c) => c.at === "1:22"), "Kiro chapters at 1:05 and 1:22");
 const vl = JUDGE_MD.match(/\[(\d) min (\d+) s on YouTube\]/); ok(vl, "JUDGE.md video length");
@@ -198,7 +198,7 @@ Object.assign(V, {
   sx_runs: ["zero","one","two","three","four","five","six"][SX.rows.length] ?? String(SX.rows.length), sx_exact: String(sx.sourceExact), sx_total: String(sx.total), sx_rep_exact: String(sx.repaired.exact), sx_rep_space: String(sx.repaired.lines - sx.repaired.exact),
   sx_kept: String(sx.untouched.lines), sx_kept_exact: String(sx.untouched.exact), sx_not: String(sx.notExact.length),
 });
-const chapters = CHAPTERS.map((c) => `          <li${/Kiro|agent/.test(c.label) ? ' class="kiro"' : ""}><a href="https://youtu.be/Jv69K3jQ6QI?t=${c.t}" data-t="${c.t}"><time datetime="PT${Math.floor(c.t / 60)}M${c.t % 60}S">${c.at}</time><span>${esc(c.label)}</span></a></li>`).join("\n");
+const chapters = CHAPTERS.map((c) => `          <li${/Kiro|agent/.test(c.label) ? ' class="kiro"' : ""}><a href="https://youtu.be/ve3QatcKAxw?t=${c.t}" data-t="${c.t}"><time datetime="PT${Math.floor(c.t / 60)}M${c.t % 60}S">${c.at}</time><span>${esc(c.label)}</span></a></li>`).join("\n");
 
 // ---------- fragments ----------
 const TICK = '<svg class="g" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 5 9.5 10 2.5"/></svg>';

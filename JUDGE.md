@@ -15,10 +15,10 @@ checks it; here the model only proposes, and two checks it cannot argue with, th
 a patch with exit 2, the Agent Stop one will not let the agent quit early), 7 steering files, a skill, a workflow, a Power
 (tried) and 18 experiment runs; each is mapped to a file and its evidence in [Kiro, impossible to miss](#kiro-impossible-to-miss).
 
-**Video:** [2 min 46 s on YouTube](https://youtu.be/Jv69K3jQ6QI). Kiro is on screen at
-[1:05](https://youtu.be/Jv69K3jQ6QI?t=65) (the specs, and what Kiro caught) and
-[1:22](https://youtu.be/Jv69K3jQ6QI?t=82) (the agent, its tools and its hooks).
-Chapters: [0:00 It lives (cold open)](https://youtu.be/Jv69K3jQ6QI?t=0) · [0:21 Check a page against its own checksum (live)](https://youtu.be/Jv69K3jQ6QI?t=21) · [0:43 Who is allowed to fix it: the gate](https://youtu.be/Jv69K3jQ6QI?t=43) · [1:05 Kiro specs, and what Kiro caught](https://youtu.be/Jv69K3jQ6QI?t=65) · [1:22 The agent, its tools and its hooks](https://youtu.be/Jv69K3jQ6QI?t=82) · [1:50 The patch, and a cheat refused](https://youtu.be/Jv69K3jQ6QI?t=110) · [2:12 The death certificate, reversed](https://youtu.be/Jv69K3jQ6QI?t=132) · [2:23 Receipts, honest limits, try it](https://youtu.be/Jv69K3jQ6QI?t=143).
+**Video:** [2 min 46 s on YouTube](https://youtu.be/ve3QatcKAxw). Kiro is on screen at
+[1:05](https://youtu.be/ve3QatcKAxw?t=65) (the specs, and what Kiro caught) and
+[1:22](https://youtu.be/ve3QatcKAxw?t=82) (the agent, its tools and its hooks).
+Chapters: [0:00 It lives (cold open)](https://youtu.be/ve3QatcKAxw?t=0) · [0:21 Check a page against its own checksum (live)](https://youtu.be/ve3QatcKAxw?t=21) · [0:43 Who is allowed to fix it: the gate](https://youtu.be/ve3QatcKAxw?t=43) · [1:05 Kiro specs, and what Kiro caught](https://youtu.be/ve3QatcKAxw?t=65) · [1:22 The agent, its tools and its hooks](https://youtu.be/ve3QatcKAxw?t=82) · [1:50 The patch, and a cheat refused](https://youtu.be/ve3QatcKAxw?t=110) · [2:12 The death certificate, reversed](https://youtu.be/ve3QatcKAxw?t=132) · [2:23 Receipts, honest limits, try it](https://youtu.be/ve3QatcKAxw?t=143).
 
 ## Where each judging criterion is answered
 
@@ -28,7 +28,7 @@ Chapters: [0:00 It lives (cold open)](https://youtu.be/Jv69K3jQ6QI?t=0) · [0:21
 | Technological Implementation | [Kiro, impossible to miss](#kiro-impossible-to-miss), [`/kiro`](https://ready.edycu.dev/kiro), [`docs/EXPERIMENTS.md`](docs/EXPERIMENTS.md) | 4 Kiro specs, a custom agent limited to 6 MCP tools, 4 hooks (one refuses a patch with exit 2), steering, a skill, a workflow and a Power; 18 experiment runs, each arm changing one thing (model, loop control, context, steering) |
 | Design | [`/`](https://ready.edycu.dev) | A candle-lit galley proof: the failing line is struck in blood-red proof ink and re-inks blue when the gate accepts the patch; each listing is a headstone with its cause of death; the run ends in a certificate of resurrection and an **IT LIVES** stamp (the README's GIFs show the re-ink, certificate and stamp; the headstone picker is on `/`). Lighthouse CI gates all six routes on every push ([`lighthouserc.json`](lighthouserc.json)) |
 | Innovation | [`docs/EXPERIMENTS.md`](docs/EXPERIMENTS.md) (E0) | The judge is the checksum printed in 1984 plus the machine's own screen and memory: the model chooses where to look, code decides what is true. On the real 1984 page, search without a model fixed 3 of 18 failing lines; the agent made all 18 checksum-consistent (N=2), 10 of them source-exact against a vision-read reference and 8 differing from it only in spaces inside a PRINT string |
-| Presentation | [video](https://youtu.be/Jv69K3jQ6QI), [README](README.md), [landing](https://ready.edycu.dev/landing/), [deck](https://ready.edycu.dev/deck/) | The README's three GIFs are captures of the live site at 1× speed |
+| Presentation | [video](https://youtu.be/ve3QatcKAxw), [README](README.md), [landing](https://ready.edycu.dev/landing/), [deck](https://ready.edycu.dev/deck/) | The README's three GIFs are captures of the live site at 1× speed |
 
 ## In the browser (about 60 s)
 
@@ -141,6 +141,6 @@ recordings; the README's 35 include 15 Gazette-derived ones that stay on the bui
 ## Links
 
 - Live: https://ready.edycu.dev · [`/judge`](https://ready.edycu.dev/judge) · [`/scan`](https://ready.edycu.dev/scan) · [`/kiro`](https://ready.edycu.dev/kiro) · [landing](https://ready.edycu.dev/landing/) · [deck](https://ready.edycu.dev/deck/)
-- Video: https://youtu.be/Jv69K3jQ6QI
+- Video: https://youtu.be/ve3QatcKAxw
 - Write-up: [I gave a Kiro agent a Commodore 64 and a checksum it can't argue with](https://dev.to/edycutjong/i-gave-a-kiro-agent-a-commodore-64-and-a-checksum-it-cant-argue-with-5hbn) (dev.to)
 - Repository (MIT): https://github.com/edycutjong/ready · [`README.md`](README.md) · [`DEMO.md`](DEMO.md) · [`ARCHITECTURE.md`](ARCHITECTURE.md)

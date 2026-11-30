@@ -507,7 +507,7 @@ footer .stampline{width:100%;font:500 12px/1.5 var(--font-data)}
     <h2 id="video-h">{{video_len}}. Kiro at 1:05 and 1:22.</h2>
     <div class="vgrid">
       <div class="player" id="yt">
-        <a class="play" href="https://youtu.be/Jv69K3jQ6QI" data-t="0">
+        <a class="play" href="https://youtu.be/ve3QatcKAxw" data-t="0">
           <img src="/landing/og.jpg?v=p4" width="1200" height="630" alt="" loading="lazy" decoding="async">
           <span><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M6 4.5v11l9-5.5z"/></svg>Play the demo video ({{video_len}}, YouTube)</span>
         </a>
@@ -614,7 +614,7 @@ footer .stampline{width:100%;font:500 12px/1.5 var(--font-data)}
       <a href="/kiro">/kiro</a>
       <a href="/landing/">Landing</a>
       <a href="/deck/">Pitch deck</a>
-      <a href="https://youtu.be/Jv69K3jQ6QI">Video</a>
+      <a href="https://youtu.be/ve3QatcKAxw">Video</a>
       <a href="https://github.com/edycutjong/ready">GitHub (MIT)</a>
       <a href="{{gh:JUDGE.md}}">JUDGE.md</a>
       <a href="https://dev.to/edycutjong/i-gave-a-kiro-agent-a-commodore-64-and-a-checksum-it-cant-argue-with-5hbn">Write-up</a>
@@ -630,7 +630,7 @@ footer .stampline{width:100%;font:500 12px/1.5 var(--font-data)}
 (() => {
   const box = document.getElementById("yt");
   const play = (t) => {
-    box.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/Jv69K3jQ6QI?autoplay=1&rel=0&start=' + (t | 0) +
+    box.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/ve3QatcKAxw?autoplay=1&rel=0&start=' + (t | 0) +
       '" title="SYNTAX ERROR IN 20, demo video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';
   };
   document.querySelectorAll("[data-t]").forEach((a) => a.addEventListener("click", (e) => {
