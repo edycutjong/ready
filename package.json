@@ -23,7 +23,7 @@
   "dependencies": {
     "@modelcontextprotocol/sdk": "1.32.2",
     "c64-ready": "3.4.0",
-    "preact": "11.2.0",
+    "preact": "11.3.0",
     "tesseract.js": "7.0.0",
     "zod": "4.6.7"
   },
